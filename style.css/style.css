@@ -1,0 +1,183 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #faf6f0;
+  color: #2f1b12;
+  line-height: 1.5;
+}
+
+img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+.header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e6ddd2;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #2f1b12;
+  font-size: 14px;
+}
+
+.nav a:hover {
+  color: #a84317;
+}
+
+.hero {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  color: #5c4d44;
+  margin-bottom: 20px;
+}
+
+.hero-img img {
+  height: 300px;
+  border-radius: 10px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #a84317;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.btn:hover {
+  background-color: #82310e;
+}
+
+.section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 28px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e6ddd2;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.card img {
+  height: 170px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.card p {
+  font-size: 13px;
+  color: #5c4d44;
+  margin-bottom: 10px;
+}
+
+.pret {
+  font-weight: bold;
+  color: #a84317;
+}
+
+.fundal-deschis {
+  background-color: #f2e9dd;
+  max-width: 100%;
+}
+
+.despre-box {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.despre-box img {
+  height: 250px;
+  border-radius: 10px;
+}
+
+.despre-box h2 {
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.footer {
+  background-color: #2f1b12;
+  color: #f5ece2;
+  text-align: center;
+  padding: 24px;
+  font-size: 13px;
+}
+
+.footer p + p {
+  margin-top: 6px;
+  opacity: 0.8;
+}
+
+@media (max-width: 760px) {
+  .hero,
+  .grid,
+  .despre-box {
+    grid-template-columns: 1fr;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
