@@ -9,6 +9,7 @@ body {
   background-color: #faf6f0;
   color: #2f1b12;
   line-height: 1.5;
+  overflow-x: hidden;
 }
 
 img {
@@ -34,6 +35,7 @@ img {
 .nav {
   display: flex;
   gap: 20px;
+  flex-wrap: wrap;
 }
 
 .nav a {
@@ -169,15 +171,95 @@ img {
   opacity: 0.8;
 }
 
-@media (max-width: 760px) {
-  .hero,
-  .grid,
-  .despre-box {
+/* Tablete și ecrane medii */
+@media (max-width: 768px) {
+  .header {
+    padding: 14px 18px;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav {
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .hero {
+    margin: 24px auto;
+    padding: 0 16px;
+    gap: 20px;
     grid-template-columns: 1fr;
   }
 
-  .header {
-    flex-direction: column;
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero-img img {
+    height: 220px;
+  }
+
+  .section {
+    padding: 36px 16px;
+  }
+
+  .section h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .card img {
+    height: 190px;
+  }
+
+  .despre-box {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .despre-box img {
+    height: 200px;
+  }
+
+  .despre-box h2 {
+    text-align: center;
+  }
+
+  .despre-box p {
+    text-align: center;
+  }
+}
+
+/* Telefoane mici */
+@media (max-width: 480px) {
+  .logo {
+    font-size: 18px;
+  }
+
+  .nav {
     gap: 10px;
+  }
+
+  .nav a {
+    font-size: 13px;
+  }
+
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .footer {
+    padding: 20px 14px;
+    font-size: 12px;
   }
 }
