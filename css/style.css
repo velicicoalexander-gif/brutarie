@@ -1,3 +1,4 @@
+/* Resetare de bază: padding/margin 0 și box-sizing border-box ca lățimile să fie previzibile */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -18,7 +19,8 @@ img {
   object-fit: cover;
 }
 
-.header {
+/* Flexbox pentru a alinia logo-ul în stânga și meniul în dreapta */
+.antet {
   background-color: #ffffff;
   border-bottom: 1px solid #e6ddd2;
   padding: 16px 32px;
@@ -32,23 +34,24 @@ img {
   font-weight: bold;
 }
 
-.nav {
+.meniu {
   display: flex;
   gap: 20px;
   flex-wrap: wrap;
 }
 
-.nav a {
+.meniu a {
   text-decoration: none;
   color: #2f1b12;
   font-size: 14px;
 }
 
-.nav a:hover {
+.meniu a:hover {
   color: #a84317;
 }
 
-.hero {
+/* CSS Grid cu 2 coloane egale (1fr 1fr) pentru secțiunea principală */
+.banner {
   max-width: 1000px;
   margin: 40px auto;
   padding: 0 24px;
@@ -58,22 +61,22 @@ img {
   align-items: center;
 }
 
-.hero h1 {
+.banner h1 {
   font-size: 34px;
   margin-bottom: 12px;
 }
 
-.hero p {
+.banner p {
   color: #5c4d44;
   margin-bottom: 20px;
 }
 
-.hero-img img {
+.banner-imagine img {
   height: 300px;
   border-radius: 10px;
 }
 
-.btn {
+.buton {
   display: inline-block;
   background-color: #a84317;
   color: #ffffff;
@@ -83,47 +86,48 @@ img {
   font-size: 14px;
 }
 
-.btn:hover {
+.buton:hover {
   background-color: #82310e;
 }
 
-.section {
+.sectiune {
   max-width: 1000px;
   margin: 0 auto;
   padding: 48px 24px;
 }
 
-.section h2 {
+.sectiune h2 {
   text-align: center;
   font-size: 26px;
   margin-bottom: 28px;
 }
 
-.grid {
+/* CSS Grid cu 3 coloane pentru cardurile de produse */
+.grila-produse {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
 
-.card {
+.card-produs {
   background-color: #ffffff;
   border: 1px solid #e6ddd2;
   border-radius: 8px;
   padding: 14px;
 }
 
-.card img {
+.card-produs img {
   height: 170px;
   border-radius: 6px;
   margin-bottom: 12px;
 }
 
-.card h3 {
+.card-produs h3 {
   font-size: 17px;
   margin-bottom: 6px;
 }
 
-.card p {
+.card-produs p {
   font-size: 13px;
   color: #5c4d44;
   margin-bottom: 10px;
@@ -139,7 +143,7 @@ img {
   max-width: 100%;
 }
 
-.despre-box {
+.despre-continut {
   max-width: 1000px;
   margin: 0 auto;
   display: grid;
@@ -148,17 +152,17 @@ img {
   align-items: center;
 }
 
-.despre-box img {
+.despre-continut img {
   height: 250px;
   border-radius: 10px;
 }
 
-.despre-box h2 {
+.despre-continut h2 {
   text-align: left;
   margin-bottom: 10px;
 }
 
-.footer {
+.subsol {
   background-color: #2f1b12;
   color: #f5ece2;
   text-align: center;
@@ -166,99 +170,91 @@ img {
   font-size: 13px;
 }
 
-.footer p + p {
+.subsol p + p {
   margin-top: 6px;
   opacity: 0.8;
 }
 
-/* Tablete și ecrane medii */
+/* Responsive: pe ecrane <= 768px trecem la 1 coloană */
 @media (max-width: 768px) {
-  .header {
+  .antet {
     padding: 14px 18px;
     flex-direction: column;
     gap: 10px;
   }
 
-  .nav {
+  .meniu {
     justify-content: center;
     gap: 14px;
   }
 
-  .hero {
-    margin: 24px auto;
-    padding: 0 16px;
-    gap: 20px;
+  .banner,
+  .grila-produse,
+  .despre-continut {
     grid-template-columns: 1fr;
   }
 
-  .hero h1 {
+  .banner {
+    margin: 24px auto;
+    padding: 0 16px;
+    gap: 20px;
+  }
+
+  .banner h1 {
     font-size: 28px;
   }
 
-  .hero-img img {
+  .banner-imagine img {
     height: 220px;
   }
 
-  .section {
+  .sectiune {
     padding: 36px 16px;
   }
 
-  .section h2 {
+  .sectiune h2 {
     font-size: 22px;
     margin-bottom: 20px;
   }
 
-  .grid {
-    grid-template-columns: 1fr;
-    gap: 16px;
-  }
-
-  .card img {
+  .card-produs img {
     height: 190px;
   }
 
-  .despre-box {
-    grid-template-columns: 1fr;
-    gap: 18px;
-  }
-
-  .despre-box img {
+  .despre-continut img {
     height: 200px;
   }
 
-  .despre-box h2 {
-    text-align: center;
-  }
-
-  .despre-box p {
+  .despre-continut h2,
+  .despre-continut p {
     text-align: center;
   }
 }
 
-/* Telefoane mici */
+/* Ajustări suplimentare pentru telefoane mici (<= 480px) */
 @media (max-width: 480px) {
   .logo {
     font-size: 18px;
   }
 
-  .nav {
+  .meniu {
     gap: 10px;
   }
 
-  .nav a {
+  .meniu a {
     font-size: 13px;
   }
 
-  .hero h1 {
+  .banner h1 {
     font-size: 24px;
   }
 
-  .btn {
+  .buton {
     width: 100%;
     text-align: center;
   }
 
-  .footer {
+  .subsol {
     padding: 20px 14px;
     font-size: 12px;
   }
